@@ -56,7 +56,6 @@ Research interests in **Large Language Models · Multimodal AI · Agentic AI · 
 
 **Multi-label Visual Recognition Framework Based on Multi-view Semantic Enhancement**
 
-First-author research on multi-label image recognition.
 
 * Designed a **multi-view feature fusion framework**
 * Integrated **ResNet-50, Swin-Tiny and MobileNetV3**
